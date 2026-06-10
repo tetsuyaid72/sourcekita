@@ -1,0 +1,6 @@
+{
+  "name": "SourceKita",
+  "description": "Toko digital source code modern, template sistem dan produk digital siap pakai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
